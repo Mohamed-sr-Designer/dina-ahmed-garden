@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>حديقة الزفاف — أحمد & دينا</title>
-<meta name="description" content="يسرنا دعوتكم لحفل عقد قرآن وزفاف أحمد & دينا — الخميس ١٧ ديسمبر ٢٠٢٦، من ٨ حتى ١١ مساءً، Villa Garden.">
+<meta name="description" content="يسرنا دعوتكم لحفل عقد قرآن وزفاف أحمد & دينا — الخميس ٧ يناير ٢٠٢٧، من ٨ حتى ١١ مساءً، Villa Garden.">
 <meta property="og:title" content="أحمد & دينا — حديقة الزفاف">
-<meta property="og:description" content="يسرنا دعوتكم لحفل عقد قرآن وزفاف · الخميس ١٧ ديسمبر ٢٠٢٦ · من ٨ حتى ١١ مساءً · Villa Garden">
+<meta property="og:description" content="يسرنا دعوتكم لحفل عقد قرآن وزفاف · الخميس ٧ يناير ٢٠٢٧ · من ٨ حتى ١١ مساءً · Villa Garden">
 <meta property="og:image" content="https://mohamed-sr-designer.github.io/dina-ahmed-garden/assets/og.jpg">
 <meta property="og:url" content="https://mohamed-sr-designer.github.io/dina-ahmed-garden/">
 <meta name="twitter:card" content="summary_large_image">
@@ -218,7 +218,7 @@ button{font:inherit;color:inherit}
   <div class="wreath-wrap" id="wrap">
     <div class="wreath">
       <svg viewBox="0 0 200 200" id="wreathSvg" aria-hidden="true"></svg>
-      <div class="mono"><b>أ <span class="fr" style="font-size:.5em;color:var(--rose-ink);margin:0 .1em">&amp;</span> د</b><span>١٧ · ١٢ · ٢٠٢٦</span></div>
+      <div class="mono"><b>أ <span class="fr" style="font-size:.5em;color:var(--rose-ink);margin:0 .1em">&amp;</span> د</b><span>٧ · ١ · ٢٠٢٧</span></div>
     </div>
     <p class="k" id="gk">حكاية جديدة… وأجمل ما فيها أنتم</p>
     <button class="enter" id="enter">ادخل الحديقة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c0-6 3-10 9-12-6 0-9 3-9 3s-3-3-9-3c6 2 9 6 9 12z"/></svg></button>
@@ -235,7 +235,7 @@ button{font:inherit;color:inherit}
     <svg class="vine" style="top:11%;right:-30px;width:46vw;height:150px" viewBox="0 0 400 200" data-vine></svg>
     <p class="in inv">يسرنا دعوتكم لحفل عقد قرآن وزفاف</p>
     <h1 class="names" aria-label="أحمد & دينا"><span class="n in">أحمد</span><span class="amp in">&amp;</span><span class="n in">دينا</span></h1>
-    <div class="when in"><b>الخميس ١٧ ديسمبر ٢٠٢٦</b><span>من ٨ حتى ١١ مساءً</span><span>ڤيلا جاردن · Villa Garden</span></div>
+    <div class="when in"><b>الخميس ٧ يناير ٢٠٢٧</b><span>من ٨ حتى ١١ مساءً</span><span>ڤيلا جاردن · Villa Garden</span></div>
     <button class="more in" id="cue">انزل للتفاصيل<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
     <svg class="vine" style="bottom:9%;left:-30px;width:46vw;height:150px;transform:scaleX(-1)" viewBox="0 0 400 200" data-vine></svg>
   </section>
@@ -335,7 +335,7 @@ $$('.rv').forEach(el=>gsap.from(el,{opacity:0,y:30,duration:.9,ease:'expo.out',s
 
 /* ── countdown rings ── */
 const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
-const target=new Date('2026-12-17T20:00:00+02:00').getTime();
+const target=new Date('2027-01-07T20:00:00+02:00').getTime();
 const U=[['d','يوم',100],['h','ساعة',24],['m','دقيقة',60],['s','ثانية',60]];const C=2*Math.PI*46;
 $('#rings').innerHTML=U.map(([k,l])=>`<div class="ring"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="46"/><circle class="fg" id="r${k}" cx="50" cy="50" r="46" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg><div><b id="v${k}">٠</b><span>${l}</span></div></div>`).join('');
 function tick(){const d=Math.max(0,target-Date.now());const v={d:Math.floor(d/864e5),h:Math.floor(d/36e5)%24,m:Math.floor(d/6e4)%60,s:Math.floor(d/1e3)%60};
@@ -343,8 +343,8 @@ function tick(){const d=Math.max(0,target-Date.now());const v={d:Math.floor(d/86
 tick();setInterval(tick,1000);
 
 /* ── calendar ── */
-$('#gcal').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'عقد قرآن وزفاف أحمد & دينا',dates:'20261217T180000Z/20261217T210000Z',details:'يسرنا دعوتكم لحفل عقد قرآن وزفاف أحمد & دينا',location:'Villa Garden — https://maps.app.goo.gl/eYoe1mGuUmShnoKu8'});
-$('#ics').href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AhmedDina//AR','BEGIN:VEVENT','UID:ahmed-dina-20261217@invite','DTSTAMP:20261008T000000Z','DTSTART:20261217T180000Z','DTEND:20261217T210000Z','SUMMARY:عقد قرآن وزفاف أحمد & دينا','LOCATION:Villa Garden','DESCRIPTION:https://maps.app.goo.gl/eYoe1mGuUmShnoKu8','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:بكرة عقد قرآن وزفاف أحمد & دينا','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n')],{type:'text/calendar'}));
+$('#gcal').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'عقد قرآن وزفاف أحمد & دينا',dates:'20270107T180000Z/20270107T210000Z',details:'يسرنا دعوتكم لحفل عقد قرآن وزفاف أحمد & دينا',location:'Villa Garden — https://maps.app.goo.gl/eYoe1mGuUmShnoKu8'});
+$('#ics').href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AhmedDina//AR','BEGIN:VEVENT','UID:ahmed-dina-20270107@invite','DTSTAMP:20261008T000000Z','DTSTART:20270107T180000Z','DTEND:20270107T210000Z','SUMMARY:عقد قرآن وزفاف أحمد & دينا','LOCATION:Villa Garden','DESCRIPTION:https://maps.app.goo.gl/eYoe1mGuUmShnoKu8','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:بكرة عقد قرآن وزفاف أحمد & دينا','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n')],{type:'text/calendar'}));
 $('#calBtn').onclick=e=>{e.stopPropagation();const o=$('#calMenu').classList.toggle('open');$('#calBtn').setAttribute('aria-expanded',o)};
 document.addEventListener('click',()=>$('#calMenu').classList.remove('open'));
 
